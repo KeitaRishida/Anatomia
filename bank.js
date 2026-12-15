@@ -1,0 +1,87 @@
+// Original practice questions. Keyword groups are separated with ; and accepted synonyms with |.
+const raw=[
+['Pharynx','The Hollow Gate','vol 3 pp. 257–266','#5ad6b3',[
+['State the extent of the pharynx.','base of skull|skull base;C6|sixth cervical|6th cervical;cricoid','From the skull base to the lower border of cricoid cartilage at C6, continuing as oesophagus.',3],
+['Name its three subdivisions.','nasopharynx|nasal pharynx;oropharynx|oral pharynx;laryngopharynx|hypopharynx','Nasopharynx, oropharynx and laryngopharynx.',3],
+['List the three constrictors and their action.','superior;middle;inferior;swallow|deglutition|propel','Superior, middle and inferior constrictors propel the bolus during swallowing.',3],
+['Name the longitudinal muscles.','stylopharyngeus;palatopharyngeus;salpingopharyngeus','Stylopharyngeus, palatopharyngeus and salpingopharyngeus elevate the pharynx.',3],
+['Explain motor innervation of the pharynx.','vagus|CN X|10th;pharyngeal plexus;stylopharyngeus;glossopharyngeal|CN IX|9th','Most muscles: vagus via pharyngeal plexus. Stylopharyngeus: glossopharyngeal nerve.',5],
+['Describe pharyngeal wall and clinical weak area.','mucosa;pharyngobasilar;muscle;buccopharyngeal;killian;diverticulum|zenker','Layers inside out: mucosa, pharyngobasilar fascia, muscle, buccopharyngeal fascia. Killian dehiscence between thyropharyngeus and cricopharyngeus can give rise to Zenker diverticulum.',10]]],
+['Larynx','The Voice Citadel','vol 3 pp. 286–295','#ffb06c',[
+['Name the three unpaired laryngeal cartilages.','thyroid;cricoid;epiglottis|epiglottic','Thyroid, cricoid and epiglottis.',3],
+['Name the paired cartilages.','arytenoid;corniculate;cuneiform','Arytenoid, corniculate and cuneiform, each paired.',3],
+['Which muscle abducts vocal folds?','posterior cricoarytenoid|posterior crico arytenoid|posterior crico-arytenoid','Posterior cricoarytenoid is the sole abductor.',3],
+['Describe motor supply of intrinsic muscles.','recurrent laryngeal;cricothyroid;external laryngeal|external branch','Recurrent laryngeal nerve supplies all except cricothyroid, supplied by external branch of superior laryngeal nerve.',5],
+['Describe sensory supply above and below vocal folds.','internal laryngeal|internal branch;above|supraglottic;recurrent laryngeal;below|infraglottic','Internal laryngeal nerve above vocal folds, recurrent laryngeal below.',5],
+['Describe the divisions of the cavity of larynx.','vestibule;vestibular folds|false vocal;ventricle;vocal folds|true vocal;infraglottic|infr glottic','Vestibule from inlet to vestibular folds; middle part between vestibular and vocal folds includes ventricle; infraglottic cavity below vocal folds.',10]]],
+['Cerebellum','The Balance Sanctum','vol 4 pp. 117–127','#a7a3ff',[
+['Name anatomical lobes.','anterior;posterior;flocculonodular|flocculo nodular','Anterior, posterior and flocculonodular lobes.',3],
+['Name the three peduncles.','superior;middle;inferior','Superior, middle and inferior cerebellar peduncles connect to midbrain, pons and medulla respectively.',3],
+['Name deep nuclei from lateral to medial.','dentate;emboliform;globose;fastigial','Dentate, emboliform, globose and fastigial.',5],
+['Name cortical layers.','molecular;purkinje;granular|granule','Molecular, Purkinje cell and granular layers from superficial to deep.',3],
+['List signs of cerebellar dysfunction.','ataxia;intention tremor;dysmetria|past pointing;hypotonia','Ataxia, intention tremor, dysmetria, hypotonia; also dysdiadochokinesia and nystagmus.',5],
+['Describe functional subdivisions and roles.','vestibulocerebellum|archicerebellum;balance|equilibrium;spinocerebellum|paleocerebellum;posture|tone;cerebrocerebellum|neocerebellum;coordination|planning','Vestibulocerebellum: equilibrium and eye movements; spinocerebellum: posture and ongoing movement; cerebrocerebellum: planning and coordination of skilled movements.',10]]],
+['Tongue','The Lingual Grove','vol 3 pp. 299–307','#fb85ad',[
+['Name the four papilla types.','filiform;fungiform;circumvallate|vallate;foliate','Filiform, fungiform, circumvallate and foliate. Filiform lack taste buds.',3],
+['Name extrinsic muscles.','genioglossus;hyoglossus;styloglossus;palatoglossus','Genioglossus, hyoglossus, styloglossus, palatoglossus.',3],
+['Motor supply of tongue?','hypoglossal|CN XII|12th;palatoglossus;vagus|CN X|10th','Hypoglossal except palatoglossus, supplied via vagus through pharyngeal plexus.',5],
+['Sensory and taste supply of anterior two-thirds?','lingual nerve|V3;chorda tympani|facial;circumvallate|vallate;glossopharyngeal|CN IX','General sensation: lingual nerve (V3); taste: chorda tympani (VII), except vallate papillae via IX.',5],
+['Sensory supply of posterior third and epiglottic region?','glossopharyngeal|CN IX;internal laryngeal|vagus|CN X','IX supplies general sensation and taste of posterior third; internal laryngeal branch of X supplies epiglottic region.',3],
+['Describe lymphatic drainage.','submental;submandibular;deep cervical|jugulo;bilateral|both sides','Tip to submental; lateral anterior tongue to submandibular; central anterior and posterior tongue to deep cervical nodes. Midline crossing and bilateral drainage are clinically important.',10]]],
+['Third ventricle','The CSF Reservoir','vol 4 pp. 168–172','#77c8fa',[
+['Where is the third ventricle?','diencephalon|between thalami|between the thalami;midline|median','A median slit-like cavity in the diencephalon between the two thalami.',3],
+['Name its communications.','interventricular|monro;lateral ventricle;cerebral aqueduct|sylvius;fourth ventricle|4th ventricle','Connects to lateral ventricles through foramina of Monro and fourth ventricle via cerebral aqueduct.',5],
+['Name structures in lateral walls.','thalamus;hypothalamus;hypothalamic sulcus','Thalamus superiorly and hypothalamus inferiorly separated by hypothalamic sulcus.',3],
+['Name structures forming the anterior wall.','lamina terminalis;anterior commissure;fornix','Lamina terminalis, anterior commissure and columns of fornix.',3],
+['Name any three of its recesses.','optic|supraoptic;infundibular;pineal|suprapineal','Optic, infundibular, pineal and suprapineal recesses.',3],
+['Trace CSF flow from lateral ventricles to subarachnoid space.','monro|interventricular;third ventricle;cerebral aqueduct|sylvius;fourth ventricle;magendie|median aperture;luschka|lateral aperture;subarachnoid','Lateral ventricles → Monro → third → aqueduct → fourth → median and lateral apertures → subarachnoid space.',10]]],
+['White matter of cerebrum','The Fiber Labyrinth','vol 4 pp. 159–164','#a0d8fa',[
+['Classify cerebral white matter fibres.','association;commissural;projection','Association connect same hemisphere; commissural connect hemispheres; projection connect cortex to lower centres.',3],
+['Name four parts of corpus callosum.','rostrum;genu;body|trunk;splenium','Rostrum, genu, body and splenium.',5],
+['What are forceps major and minor?','splenium;occipital;genu;frontal','Forceps major from splenium connect occipital lobes; forceps minor from genu connect frontal lobes.',5],
+['Give two examples of long association bundles.','longitudinal|uncinate|cingulum;association','Examples: superior and inferior longitudinal fasciculi, uncinate fasciculus, cingulum. Include their association role.',3],
+['What is corona radiata?','projection;internal capsule;cortex','Fan-shaped projection fibres between cortex and internal capsule.',3],
+['Compare the three fibre classes with examples.','association;same hemisphere|ipsilateral;commissural;corpus callosum;projection;internal capsule','Association: ipsilateral cortical connections, e.g. uncinate fasciculus. Commissural: across hemispheres, e.g. corpus callosum. Projection: cortex and subcortical centres, e.g. internal capsule.',10]]],
+['Internal capsule','The Motor Fortress','vol 4 pp. 162–165','#f2cf72',[
+['Name the five parts of internal capsule.','anterior limb;genu;posterior limb;retrolentiform|retrolenticular;sublentiform|sublenticular','Anterior limb, genu, posterior limb, retrolentiform and sublentiform parts.',5],
+['Relations of anterior limb?','caudate;lentiform|lenticular','Head of caudate medially, lentiform nucleus laterally.',3],
+['Relations of posterior limb?','thalamus;lentiform|lenticular','Thalamus medially and lentiform nucleus laterally.',3],
+['Main motor fibres in genu and posterior limb?','corticonuclear|corticobulbar;corticospinal','Genu: corticonuclear; posterior limb: corticospinal.',3],
+['Where run visual and auditory radiations?','optic|visual;retrolentiform|retrolenticular;auditory;sublentiform|sublenticular','Optic radiation mainly retrolentiform (some temporal fibres sublentiform); auditory radiation sublentiform.',5],
+['Describe key blood supply and effect of lesion.','lenticulostriate|middle cerebral;anterior choroidal;contralateral;hemiplegia|hemiparesis','Lenticulostriate MCA branches and anterior choroidal artery are major suppliers; recurrent artery of Heubner supplies parts of anterior limb. Lesion can cause contralateral hemiplegia with sensory loss depending on extent.',10]]],
+['Spinal cord','The Ascending Tower','vol 4 pp. 34–53','#fb9278',[
+['Extent of adult spinal cord?','foramen magnum|medulla;L1|L2|first lumbar|second lumbar;conus medullaris','Continues from medulla at foramen magnum and ends as conus medullaris near L1–L2.',3],
+['Name the enlargements.','cervical;lumbar|lumbosacral','Cervical and lumbosacral enlargements supply upper and lower limbs.',3],
+['Name horns and key functions.','anterior|ventral;motor;posterior|dorsal;sensory;lateral;autonomic|sympathetic','Anterior motor, posterior sensory processing, lateral autonomic (especially sympathetic T1–L2).',5],
+['Modalities of lateral spinothalamic tract?','pain;temperature','Pain and temperature; fibres cross in anterior white commissure near entry level.',3],
+['Modalities of dorsal columns?','fine touch|discriminative touch;vibration;proprioception|position','Discriminative touch, vibration and conscious proprioception.',5],
+['Explain Brown-Séquard syndrome.','ipsilateral;motor|corticospinal;proprioception|vibration;contralateral;pain;temperature','Hemisection causes ipsilateral motor and dorsal-column deficits below lesion, contralateral pain/temperature loss beginning slightly below lesion, plus segmental deficits.',10]]],
+['Pharyngeal arches','The Six Arch Ruins','Maji Jose ch. 1; general embryology','#df9aff',[
+['Name nerve of each functional arch (1, 2, 3, 4, 6).','trigeminal|V3;facial|VII;glossopharyngeal|IX;superior laryngeal;recurrent laryngeal','1 V (especially V3 motor), 2 VII, 3 IX, 4 superior laryngeal X, 6 recurrent laryngeal X.',5],
+['First arch skeletal derivatives: name two ossicles and cartilage.','malleus;incus;meckel','Meckel cartilage is the first arch cartilage; malleus and incus arise from first arch.',3],
+['Second arch muscle and skeletal examples.','facial expression|facial muscles;stapes;styloid;lesser horn|lesser cornu','Muscles of facial expression, stapedius, stylohyoid, posterior digastric; stapes, styloid and lesser horn/upper body of hyoid.',5],
+['Third arch muscle and skeletal structures.','stylopharyngeus;greater horn|greater cornu;hyoid','Stylopharyngeus; greater horn and lower part of body of hyoid.',3],
+['Derivatives of third and fourth pouches?','thymus;inferior parathyroid;superior parathyroid;ultimobranchial','Third: thymus and inferior parathyroids. Fourth: superior parathyroids and ultimobranchial body (often described with fifth pouch).',5],
+['Describe first arch muscular derivatives.','mastication;mylohyoid;anterior belly|anterior digastric;tensor tympani;tensor veli palatini;mandibular|V3','Masticatory muscles, mylohyoid, anterior digastric, tensor tympani, tensor veli palatini; supplied by V3.',10]]],
+['Development of thyroid & pituitary','The Endocrine Shrine','vol 3 pp. 158–159, 221–223','#74e2ca',[
+['Site and origin of thyroid primordium?','endoderm;foramen caecum|foramen cecum;midline|median','Median endodermal thickening at foramen caecum of tongue.',3],
+['Name duct and two possible anomalies.','thyroglossal;cyst;lingual thyroid|ectopic thyroid|fistula','Thyroglossal duct normally disappears; persistence can cause cyst/fistula; failed descent may produce lingual thyroid.',5],
+['Origin of anterior pituitary?','rathke;oral ectoderm|stomodeum|stomodaeum','Rathke pouch, an ectodermal upgrowth from roof of primitive mouth.',3],
+['Origin of posterior pituitary?','neuroectoderm|neural ectoderm;diencephalon;infundibulum','Neuroectodermal downgrowth from diencephalon forms infundibulum and posterior pituitary.',3],
+['Parts of adenohypophysis.','pars distalis;pars tuberalis;pars intermedia','Pars distalis, tuberalis and intermedia.',3],
+['Outline thyroid descent and applied anatomy.','foramen caecum|foramen cecum;endoderm;thyroglossal;hyoid;trachea;cyst|ectopic','Endodermal thyroid bud descends from foramen caecum via thyroglossal duct, passing in relation to hyoid to reach anterior trachea. Duct regresses; remnants can form cysts; ectopic thyroid can occur.',10]]],
+['Development of face, palate & tongue','The Creation Vale','Maji Jose ch. 2; vol 3 pp. 256–257, 305–306','#ff9dc3',[
+['Name the five facial prominences.','frontonasal;maxillary;mandibular;two|paired','One frontonasal prominence, paired maxillary and paired mandibular prominences.',3],
+['Development of upper lip and philtrum?','medial nasal;maxillary;intermaxillary|philtrum','Fused medial nasal prominences give intermaxillary segment including philtrum; maxillary prominences form lateral upper lip.',5],
+['Origin of primary and secondary palate?','intermaxillary;palatal shelves|palatine processes;maxillary;incisive foramen','Primary palate from intermaxillary segment; secondary from maxillary palatal shelves, joining primary near incisive foramen.',5],
+['Explain cleft lip and cleft palate.','maxillary;medial nasal;fusion;palatal shelves|palatine processes','Typical cleft lip: failure of union of maxillary and medial nasal prominences. Cleft palate: failure of palatal shelf fusion with each other, primary palate or nasal septum.',5],
+['Origin of anterior two-thirds and posterior third of tongue.','first arch;lateral lingual swellings;third arch;hypobranchial|hypopharyngeal','Anterior two-thirds mainly first-arch lateral lingual swellings; posterior third chiefly third arch hypopharyngeal eminence; posterior-most epiglottic region fourth arch.',5],
+['Explain tongue muscle development and anomalies.','occipital somites|occipital myotomes;hypoglossal;ankyloglossia;lingual thyroid|bifid tongue','Most tongue muscles from occipital somites, carrying hypoglossal supply. Ankyloglossia, bifid tongue and lingual thyroid are related clinical anomalies.',10]]],
+['Genetics','The Genome Vault','General genetics; KUHS scheme','#c2ed89',[
+['What is a gene and allele?','DNA;hereditary|inheritance;variant|alternative','Gene: DNA sequence producing a functional product. Allele: alternative version of a gene.',3],
+['Define genotype and phenotype.','genetic|allele;observable|expressed|characteristic','Genotype is genetic constitution; phenotype is observable expression influenced by genotype and environment.',3],
+['In Aa × Aa recessive inheritance, give genotype ratio and affected probability.','1 2 1|1:2:1;25|one quarter|1/4','AA:Aa:aa = 1:2:1; affected aa = 25% assuming complete penetrance.',5],
+['Give karyotypes of Down, Turner and Klinefelter syndromes.','trisomy 21|47 xx 21|47 xy 21;45 x|monosomy x;47 xxy|xxy','Down: usually trisomy 21; Turner: 45,X; Klinefelter: 47,XXY.',5],
+['Explain nondisjunction.','chromosomes|chromatid;failure|fail;separate|segregation;meiosis|mitosis','Failure of homologous chromosomes or sister chromatids to separate in meiosis or mitosis, causing abnormal chromosome numbers.',5],
+['Compare autosomal dominant, recessive and X-linked recessive patterns.','dominant;one allele|heterozygous;recessive;two alleles|homozygous;X linked|X-linked;male|males','Autosomal dominant often manifests with one pathogenic allele; recessive generally requires both alleles; X-linked recessive commonly affects hemizygous males and shows no father-to-son transmission.',10]]]
+];
