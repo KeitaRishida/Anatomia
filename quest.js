@@ -854,6 +854,7 @@ function bossArt(i,impact){
 }
 function enterQuest(i){
  if(!Number.isInteger(i)||!zones[i])return;
+ if(i===10){tdMenu();return}
  questState={i,pos:Math.min(3,save.story[i]||0)};questRoom();
 }
 function questRoom(){
